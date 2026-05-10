@@ -1,0 +1,16 @@
+{
+  "name": "wa-field-tracker-feeder-imap",
+  "version": "1.0.0",
+  "description": "IMAP email feeder for Omni-Brain — polls any IMAP mailbox and ingests emails into Supabase",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.0",
+    "dotenv": "^17.3.1",
+    "imapflow": "^1.0.194",
+    "mailparser": "^3.7.2"
+  }
+}
